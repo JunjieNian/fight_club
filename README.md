@@ -27,7 +27,6 @@ fight_club/
   shaders/                  Ray tracing, lighting, and volumes
   scene/                    Generated geometry
   submission/               Source ZIP and MP4 for submission
-  tests/                    Animation and volume checks
   assignment/               Local copies of course references
   pyproject.toml            Dependency configuration
   uv.lock                   Locked dependencies
